@@ -217,7 +217,6 @@ ul {
   margin-left: -10%;
   height: 480px;
   border-bottom-left-radius: 64px;
-  overflow: hidden;
   position: relative;
   z-index: 1;
 }
@@ -324,7 +323,6 @@ ul {
 
 .contact-details li.office-address svg {
   margin-top: 3px;
-  flex-shrink: 0;
 }
 
 .social-section h4 {
